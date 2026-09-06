@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 using UnityEngine.Events;
-using UnityEditor.SceneManagement;
+
 using UnityEngine.SceneManagement;
 
 public class DialogueManager : MonoBehaviour
@@ -15,6 +15,7 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private bool isIntro;
     [SerializeField] private bool isPreJameos;
     [SerializeField] private bool isAbisofalla;
+    [SerializeField] private bool isPreHongo;
 
     [System.Serializable]
     private class DialogueEvent
@@ -121,9 +122,13 @@ SceneManager.LoadScene("Jameos");
         {
             SceneManager.LoadScene("Abisofalla");
         }
+        else if (isPreHongo)
+        {
+            SceneManager.LoadScene("Hongo");
+        }
         else
         {
-            SceneManager.LoadScene("IntroScene");
+            SceneManager.LoadScene("Mundo");
         }
      
         onDialogueEnd?.Invoke();

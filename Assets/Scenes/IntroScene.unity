@@ -232,6 +232,7 @@ MonoBehaviour:
   isIntro: 1
   isPreJameos: 0
   isAbisofalla: 0
+  isPreHongo: 0
   dialogueEvents: []
   onDialogueEnd:
     m_PersistentCalls:
@@ -963,6 +964,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1475570359}
   m_CullTransparentMesh: 1
+--- !u!1 &1550825294
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1550825296}
+  - component: {fileID: 1550825295}
+  m_Layer: 0
+  m_Name: VideoStart
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1550825295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1550825294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44f3274b01f874e48be178c11d17fe49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  videoPlayer: {fileID: 14511768}
+  playOnPrepared: 1
+--- !u!4 &1550825296
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1550825294}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -20.65831, y: -54.895733, z: 0.060921296}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1593137310
 GameObject:
   m_ObjectHideFlags: 0
@@ -1191,7 +1238,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1952989589}
   - component: {fileID: 1952989591}
-  - component: {fileID: 1952989590}
+  - component: {fileID: 1952989592}
   m_Layer: 5
   m_Name: Video
   m_TagString: Untagged
@@ -1218,7 +1265,15 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1952989590
+--- !u!222 &1952989591
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1952989588}
+  m_CullTransparentMesh: 1
+--- !u!114 &1952989592
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1245,14 +1300,6 @@ MonoBehaviour:
     y: 0
     width: 1
     height: 1
---- !u!222 &1952989591
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1952989588}
-  m_CullTransparentMesh: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1263,3 +1310,4 @@ SceneRoots:
   - {fileID: 14511769}
   - {fileID: 204515314}
   - {fileID: 1870381835}
+  - {fileID: 1550825296}

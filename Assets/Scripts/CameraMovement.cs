@@ -18,6 +18,9 @@ public class CameraMovement : MonoBehaviour
     [SerializeField] private float minY = -20f;
     [SerializeField] private float maxY = 20f;
 
+    [Header("Camera Color")]
+    [SerializeField] private Color backgroundColor = Color.black;
+
     private Vector3 dragOrigin;
     private Camera _camera;
 
@@ -113,5 +116,10 @@ public class CameraMovement : MonoBehaviour
     public void Exit()
     {
         Application.Quit();
+    }
+
+    public void ChangeColor()
+    {
+        _camera.backgroundColor = backgroundColor;
     }
 }
